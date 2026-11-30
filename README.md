@@ -91,6 +91,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 | AI 평가·모니터링 | Langfuse, Langsmith, Wandb, MLflow, Evidently, OpenTelemetry |
 | 워크플로 오케스트레이션 | Apache Airflow, Prefect |
 | ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning |
+| Data Analysis & Visualization | NumPy, Pandas, Matplotlib, Seaborn |
 | 백엔드 | FastAPI, Django, Spring Boot, Laravel |
 | Infra & Cloud | AWS (EKS, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm|
 | CI/CD | Argo CD, GitHub Actions, Fastlane, CircleCI|
