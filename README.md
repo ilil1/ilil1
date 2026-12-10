@@ -38,7 +38,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 | 영역 | 적용 기술 |
 |---|---|
 | AI 에이전트 | LangChain, LangGraph, MCP, OpenAI API |
-| LLMOps | Langfuse, Prefect, Evidently |
+| LLMOps | Langfuse, Prefect |
 | Infra & Cloud | AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm |
 | CI/CD | GitHub Actions, Argo CD, AWS (CodeBuild) |
 | 백엔드 | FastAPI, Django, Spring Boot, Mybatis, Flyway |
