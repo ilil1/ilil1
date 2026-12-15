@@ -30,7 +30,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 - **AI 에이전트:** LangChain, LangGraph, MCP, OpenAI API
 - **검색:** Elasticsearch(Nori/BM25), Qdrant
 - **LLMOps:** Langfuse, Prefect, DeepEval, OpenTelemetry
-- **Infra & Cloud:** AWS (EKS, EC2), Docker, Kubernetes, Helm
+- **Infra & Cloud:** AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm
 
 <details>
 <summary>전체 사용 기술 보기</summary>
@@ -93,7 +93,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 | ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning |
 | Data Analytics | NumPy, Pandas, Matplotlib, Seaborn |
 | 백엔드 | FastAPI, Django, Spring Boot, Laravel |
-| Infra & Cloud | AWS (EKS, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm |
+| Infra & Cloud | AWS (EKS, EC2, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm |
 | CI/CD | GitHub Actions, CircleCI, Fastlane, Argo CD |
 | 데이터 저장·검색 | MySQL, Elasticsearch(Nori/BM25), Qdrant, neo4j, BigQuery |
 | 캐시·비동기 처리 | Redis, RabbitMQ |
