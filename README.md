@@ -3,7 +3,7 @@
 #  Kim geon woo
 
 4년 차 소프트웨어 엔지니어로서 다양한 AI Agent 설계·구현부터 LLMOps 까지 AI 서비스의 통합 시스템을 구축했습니다.  
-Evals로 LLM의 응답 품질 평가, Observability 로써 Tracing 및 Monitoring을 하는 LLMOps를 설계 및 구현했습니다.  
+Evals로 LLM의 응답 품질 평가, Observability 로써 Tracing 및 Monitoring을 하는 Closed-loop LLMOps를 설계 및 구현했습니다.  
 ML·DL 알고리즘과 모델 학습 원리를 익히고, LoRA 기반 파인튜닝을 개인 프로젝트로 AI 에 대한 개발 역량을 넓히고 있습니다.  
 데이터 특성에 맞는 DB 선정·스키마 설계, 확장 가능한 프론트·백엔드 어플리케이션 아키텍처 설계 역량을 갖추고 있습니다.  
 AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo CD를 활용한 GitOps 배포 자동화를 구축할 수 있습니다.  
