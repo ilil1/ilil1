@@ -29,7 +29,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 
 - **AI 에이전트:** LangChain, LangGraph, MCP, OpenAI API
 - **검색:** Elasticsearch(Nori/BM25), Qdrant
-- **LLMOps:** Langfuse, Prefect, DeepEval, OpenTelemetry
+- **LLMOps:** Langfuse, Prefect, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry
 - **Infra & Cloud:** AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm
 
 <details>
@@ -38,7 +38,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 | 영역 | 적용 기술 |
 |---|---|
 | AI 에이전트 | LangChain, LangGraph, MCP, OpenAI API |
-| LLMOps | Langfuse, Prefect, DeepEval |
+| LLMOps | Langfuse, Prefect, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry |
 | Infra & Cloud | AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm |
 | CI/CD | GitHub Actions, Argo CD, AWS (CodeBuild) |
 | 백엔드 | FastAPI, Django, Spring Boot, Mybatis, Flyway |
@@ -88,7 +88,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 |---|---|
 | Language | Python, Kotlin, Java, Dart, Swift, JavaScript  |
 | AI 에이전트 | LangChain, LangGraph, MCP |
-| AI 평가·모니터링 | Langfuse, Langsmith, DeepEval, Wandb, MLflow, OpenTelemetry |
+| AI 평가·모니터링 | Langfuse, Langsmith, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry Wandb, MLflow |
 | 워크플로 오케스트레이션 | Apache Airflow, Prefect |
 | ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning |
 | Data Analytics | NumPy, Pandas, Matplotlib, Seaborn |
