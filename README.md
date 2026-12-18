@@ -23,7 +23,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Helm·Argo 
 - Ops-service 운영 API와 Langfuse·Prefect·DeepEval를 연동해 LLM 응답 품질 평가·추적·관리 체계인 LLMOps를 구축.
 - Kubernetes 리소스 설계, HPA·Cluster Autoscaler 기반 Pod·노드 자동 확장 및 영속 스토리지 구성.        
 - AWS EKS 클러스터·노드 구축 및 VPC·서브넷·NAT Gateway 등 네트워크와 IAM 역할·권한 구성.       
-- GitHub Actions·Helm·Argo CD를 활용한 CI/CD 및 GitOps 배포 자동화 구축.    
+- GitHub Actions 기반 CI 및 Argo CD 기반 GitOps 배포 자동화와 Helm·Kustomize를 활용한 Kubernetes 배포 구성 관리.    
 
 #### 사용 기술
 
