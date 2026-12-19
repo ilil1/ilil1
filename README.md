@@ -18,10 +18,10 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 
 - **프로젝트 원본 링크 :** [https://github.com/ilil1/SKN34-4th-1Team](https://github.com/ilil1/SKN34-4th-1Team)  
 - 프로젝트 전반의 시스템 아키텍처 및 디렉터리 구조 설계·구현  
-- 사용자 의도를 분석해 업무 기능을 연결하는 LLM 기반 라우팅과 Human-in-the-loop를 설계·구현.
+- 사용자 의도를 분석해 업무 기능을 연결하는 LLM 기반 라우팅과 Human-in-the-loop를 설계·구현.  
 - NeMo Guardrails·Presidio 를 활용한 프롬프트 인젝션 방어, 개인정보 마스킹, Agent 도구 실행 통제 및 LLM 출력 검증 구현.  
 - LLM Evaluation Engine 구현 및 Prefect 기반 Evaluation Pipeline·Runner 구축.    
-- Ops-service 운영 API와 Langfuse·Prefect·DeepEval를 연동해 LLM 응답 품질 평가·추적·관리 체계인 LLMOps를 구축.
+- Ops-service 운영 API와 Langfuse·Prefect·DeepEval를 연동해 LLM 응답 품질 평가·추적·관리 체계인 LLMOps를 구축.  
 - Kubernetes 리소스 설계, HPA·Cluster Autoscaler 기반 Pod·노드 자동 확장 및 영속 스토리지 구성.        
 - AWS EKS 클러스터·노드 구축 및 VPC·서브넷·NAT Gateway 등 네트워크와 IAM 역할·권한 구성.       
 - GitHub Actions 기반 CI 및 Argo CD 기반 GitOps 배포 자동화와 Helm·Kustomize를 활용한 Kubernetes 배포 구성 관리.    
@@ -30,7 +30,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 
 - **AI 에이전트:** LangChain, LangGraph, MCP, OpenAI API
 - **검색:** Elasticsearch(Nori/BM25), Qdrant
-- **LLMOps:** Langfuse, Prefect, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry
+- **LLMOps:** Langfuse, Prefect, DeepEval, OpenTelemetry
 - **Infra & Cloud:** AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize
 
 <details>
@@ -38,7 +38,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 
 | 영역 | 적용 기술 |
 |---|---|
-| AI 에이전트 | LangChain, LangGraph, MCP, OpenAI API |
+| AI 에이전트 | LangChain, LangGraph, MCP, Presidio, NeMo Guardrails, OpenAI API |
 | LLMOps | Langfuse, Prefect, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry |
 | Infra & Cloud | AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize |
 | CI/CD | GitHub Actions, Argo CD, AWS (CodeBuild) |
