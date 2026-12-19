@@ -88,8 +88,8 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 | 영역 | 적용 기술 |
 |---|---|
 | Language | Python, Kotlin, Java, Dart, Swift, JavaScript  |
-| AI 에이전트 | LangChain, LangGraph, MCP |
-| AI 평가·모니터링 | Langfuse, Langsmith, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry Wandb, MLflow |
+| AI 에이전트 | LangChain, LangGraph, MCP, Presidio, NeMo Guardrails |
+| AI 평가·모니터링 | Langfuse, Langsmith, DeepEval, OpenTelemetry Wandb, MLflow |
 | 워크플로 오케스트레이션 | Apache Airflow, Prefect |
 | ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning |
 | Data Analytics | NumPy, Pandas, Matplotlib, Seaborn |
