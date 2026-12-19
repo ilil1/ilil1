@@ -17,7 +17,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 (2026.9.20 ~ 2026.10.15)
 
 - **프로젝트 원본 링크 :** [https://github.com/ilil1/SKN34-4th-1Team](https://github.com/ilil1/SKN34-4th-1Team)  
-- 프로젝트 전반의 시스템 아키텍처 및 디렉터리 구조 설계·구현  
+- 마이크로서비스(MSA) 기반 시스템 아키텍처 및 프로젝트 디렉터리 구조 설계·구현.  
 - 사용자 의도를 분석해 업무 기능을 연결하는 LLM 기반 라우팅과 Human-in-the-loop를 설계·구현.  
 - NeMo Guardrails·Presidio 를 활용한 프롬프트 인젝션 방어, 개인정보 마스킹, Agent 도구 실행 통제 및 LLM 출력 검증 구현.  
 - LLM Evaluation Engine 구현 및 Prefect 기반 Evaluation Pipeline·Runner 구축.    
