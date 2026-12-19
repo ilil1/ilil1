@@ -28,7 +28,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 
 #### 사용 기술
 
-- **AI 에이전트:** LangChain, LangGraph, MCP, OpenAI API
+- **AI 에이전트:** LangChain, LangGraph, MCP, Presidio, NeMo Guardrails, OpenAI API
 - **검색:** Elasticsearch(Nori/BM25), Qdrant
 - **LLMOps:** Langfuse, Prefect, DeepEval, OpenTelemetry
 - **Infra & Cloud:** AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize
@@ -39,7 +39,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 | 영역 | 적용 기술 |
 |---|---|
 | AI 에이전트 | LangChain, LangGraph, MCP, Presidio, NeMo Guardrails, OpenAI API |
-| LLMOps | Langfuse, Prefect, DeepEval, Presidio, NeMo Guardrails, OpenTelemetry |
+| LLMOps | Langfuse, Prefect, DeepEval, OpenTelemetry |
 | Infra & Cloud | AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize |
 | CI/CD | GitHub Actions, Argo CD, AWS (CodeBuild) |
 | 백엔드 | FastAPI, Django, Spring Boot, Mybatis, Flyway |
