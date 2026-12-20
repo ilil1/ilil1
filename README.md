@@ -17,7 +17,7 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 
 - **프로젝트 원본 링크 :** [https://github.com/ilil1/SKN34-4th-1Team](https://github.com/ilil1/SKN34-4th-1Team)  
 - 마이크로서비스(MSA) 기반 시스템 아키텍처 및 프로젝트 디렉터리 구조 설계·구현.  
-- NeMo Guardrails·Presidio 를 활용한 프롬프트 인젝션 방어, 개인정보 마스킹, Agent 도구 실행 통제 및 LLM 출력 검증 구현.  
+- NeMo Guardrails 로 다양한 보안 정책을 통합관리 및 직·간접 프롬프트 인젝션 방어, Agent 도구 호출·응답 및 LLM 입출력 검증 구현.   
 - LLM Evaluation Engine 구현 및 Prefect 기반 Evaluation Pipeline·Runner 구축.    
 - Ops-service 운영 API와 Langfuse·Prefect·DeepEval를 연동해 LLM 응답 품질 평가·추적·관리 체계인 LLMOps를 구축.  
 - Kubernetes 리소스 설계, HPA·Cluster Autoscaler 기반 Pod·노드 자동 확장 및 영속 스토리지 구성.        
