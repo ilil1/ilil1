@@ -90,8 +90,8 @@ AWS EKS 클러스터와 노드·네트워크 환경을 구성하고, Kustomize·
 | AI 에이전트 | LangChain, LangGraph, MCP, Presidio, NeMo Guardrails |
 | AI 평가·모니터링 | Langfuse, Langsmith, DeepEval, OpenTelemetry Wandb, MLflow |
 | 워크플로 오케스트레이션 | Apache Airflow, Prefect |
-| ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning, huggingface, dvc |
-| Data Analytics | NumPy, Pandas, Matplotlib, Seaborn, kaggle |
+| ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning, Huggingface, Dvc |
+| Data Analytics | NumPy, Pandas, Matplotlib, Seaborn, Kaggle |
 | 백엔드 | FastAPI, Spring Boot, Laravel, Django |
 | Infra & Cloud | AWS (EKS, EC2, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm, Kustomize |
 | CI/CD | GitHub Actions, CircleCI, Fastlane, Argo CD |
