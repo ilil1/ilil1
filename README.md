@@ -96,7 +96,7 @@ EDA부터 ML/DL 모델 학습, LoRA 기반 LLM 파인튜닝까지 개인 프로�
 | Data Analytics | NumPy, Pandas, Matplotlib, Seaborn, Kaggle |
 | 백엔드 | FastAPI, Spring Boot, Laravel, Django |
 | Infra & Cloud | AWS (EKS, EC2, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm, Kustomize |
-| CI/CD | GitHub Actions, CircleCI, Fastlane, Argo CD |
+| CI/CD | GitHub Actions, CircleCI, Fastlane, Argo CD, Argo Rollouts |
 | 데이터 저장·검색 | MySQL, Elasticsearch(Nori/BM25), Qdrant, neo4j, BigQuery |
 | 캐시·비동기 처리 | Redis, RabbitMQ |
 | 프론트엔드 | React, Vue.js |
