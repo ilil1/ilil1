@@ -20,6 +20,7 @@ EDA부터 ML/DL 모델 학습, LoRA 기반 LLM 파인튜닝까지 개인 프로�
 - Kubernetes 리소스 설계, HPA·Cluster Autoscaler 기반 Pod·노드 자동 확장 및 영속 스토리지 구성.
 - AWS EKS 클러스터·노드 구축 및 VPC·서브넷·NAT Gateway 등 네트워크와 IAM 역할·권한 구성.
 - GitHub Actions 기반 CI 및 Argo CD 기반 GitOps 배포 자동화와 Helm·Kustomize를 활용한 Kubernetes 배포 구성 관리.
+- Argo Rollouts·Prometheus·Grafana 기반 Canary 배포 및 서비스 품질 모니터링과 장애 복구 자동화 구축   
 - NeMo Guardrails로 다양한 보안 정책을 통합 관리, 직·간접 프롬프트 인젝션 방어, Agent 도구 호출·응답 및 LLM 입출력 검증 구현.
 - Presidio 기반 개인정보 탐지·마스킹 통합 관리 및 한국어 AI 모델(KoMask)을 활용한 이름·상세 주소·계좌번호 탐지와 오탐 개선.   
 - LLM Evaluation Engine 구현 및 Prefect 기반 Evaluation Pipeline·Runner 구축.    
