@@ -42,7 +42,7 @@ EDA부터 ML/DL 모델 학습, LoRA 기반 LLM 파인튜닝까지 개인 프로�
 | AI 에이전트 | LangChain, LangGraph, MCP, Presidio, NeMo Guardrails, OpenAI API |
 | LLMOps | Langfuse, Prefect, DeepEval, OpenTelemetry |
 | Infra & Cloud | AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize |
-| CI/CD | GitHub Actions, Argo CD, AWS (CodeBuild) |
+| CI/CD | GitHub Actions, Argo CD, Argo Rollouts, AWS (CodeBuild) |
 | 백엔드 | FastAPI, Django, Spring Boot, Mybatis, Flyway |
 | 데이터 저장·검색 | MySQL, Elasticsearch(Nori/BM25), Qdrant |
 | 캐시·비동기 처리 | Redis, RabbitMQ |
