@@ -32,7 +32,7 @@ EDA부터 ML/DL 모델 학습, LoRA 기반 LLM 파인튜닝까지 개인 프로�
 - **AI 에이전트:** LangChain, LangGraph, MCP, Presidio, NeMo Guardrails, OpenAI API
 - **검색:** Elasticsearch(Nori/BM25), Qdrant
 - **LLMOps:** Langfuse, Prefect, DeepEval, OpenTelemetry
-- **Infra & Cloud:** AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize
+- **Infra & Cloud:** AWS (EKS, ECR, EC2, EBS), Docker, Kubernetes, Helm, Kustomize, Terraform
 
 <details>
 <summary>전체 사용 기술 보기</summary>
@@ -95,7 +95,7 @@ EDA부터 ML/DL 모델 학습, LoRA 기반 LLM 파인튜닝까지 개인 프로�
 | ML/DL 및 Model | Scikit_Learn, PyTorch, Fine-tuning, Huggingface, Dvc |
 | Data Analytics | NumPy, Pandas, Matplotlib, Seaborn, Kaggle |
 | 백엔드 | FastAPI, Spring Boot, Laravel, Django |
-| Infra & Cloud | AWS (EKS, EC2, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm, Kustomize |
+| Infra & Cloud | AWS (EKS, EC2, Lambda, S3, RDS), Runpod, Docker, Docker-Compose, Kubernetes, Helm, Kustomize, Terraform |
 | CI/CD | GitHub Actions, CircleCI, Fastlane, Argo CD, Argo Rollouts |
 | 데이터 저장·검색 | MySQL, Elasticsearch(Nori/BM25), Qdrant, neo4j, BigQuery |
 | 캐시·비동기 처리 | Redis, RabbitMQ |
